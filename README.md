@@ -77,12 +77,12 @@ cd Real-Time-Collaborative-Code-Editor
 npm install
 2. Start Docker and Redis
 Start Docker Desktop first if using Windows or macOS.
-docker ps
-docker compose up -d
-docker exec redis-cache redis-cli ping
+1) docker ps --->
+2) docker compose up -d ---->
+3) docker exec redis-cache redis-cli ping
 Expected Redis response: PONG.
 3. Build and launch
-npm run build
+npm run build --->
 npm run dev
 Open http://localhost:5173 or the frontend URL printed in the terminal. Keep the development terminal running.
 Service	Local port
